@@ -2,6 +2,14 @@
 
 I build machine-learning, backend, and systems projects, with an emphasis on explaining how they work and documenting the evidence behind their results.
 
+[Explore Research et AL](https://researchetal.vercel.app/articles) · [Try the React chatbot](https://sidd2006.github.io/chatbot-project/)
+
+| [PathSnap · Route reconstruction](https://github.com/sidd2006/PathSnap) | [Jackfruit · Linux containers](https://github.com/sidd2006/OS-Jackfruit-FINAL) |
+| :---: | :---: |
+| [![Map of a reconstructed GPS trip](https://raw.githubusercontent.com/sidd2006/PathSnap/e840c5372e768bc5e2a32a05a0c91621693043cd/docs/ui_web.jpg)](https://github.com/sidd2006/PathSnap) | [![Terminal output from a container workload](https://raw.githubusercontent.com/sidd2006/OS-Jackfruit-FINAL/99c18b6bd02907ea5e903c5663ed83b8b1133b10/Screenshot%20from%202026-04-13%2015-02-28.png)](https://github.com/sidd2006/OS-Jackfruit-FINAL) |
+| **[20D-STRAT · Offline signals](https://github.com/sidd2006/20D-STRAT)** | **[HID · Secure entry](https://github.com/sidd2006/hid-secure-entry)** |
+| [![Two signal rules on simulated prices](https://raw.githubusercontent.com/sidd2006/20D-STRAT/3077bf852fe577d02a88926994437d9aabb644d6/docs/preview.svg)](https://github.com/sidd2006/20D-STRAT) | [![Five kiosk decision examples with synthetic inputs](https://raw.githubusercontent.com/sidd2006/hid-secure-entry/7231474089f2ff46d5455c4311c25d63d7f8a99d/docs/preview.svg)](https://github.com/sidd2006/hid-secure-entry) |
+
 ## Selected team projects
 
 | Project | Focus |
